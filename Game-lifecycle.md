@@ -1,4 +1,4 @@
-### Diagram
+## Diagram
 ```mermaid
 sequenceDiagram
   participant c as Client
