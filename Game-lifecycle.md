@@ -1,3 +1,4 @@
+### Diagram
 ```mermaid
 sequenceDiagram
   participant c as Client
@@ -26,21 +27,21 @@ sequenceDiagram
   end
 ```
 ---
-`join`
+### `join`
 ```json
 {
   "type": "join",
   "user": "<access-token>"
 }
 ```
-`leave`
+### `leave`
 ```json
 {
   "type": "leave"
 }
 ```
 ---
-`init`
+### `init`
 ```json
 {
   "type": "init",
@@ -99,21 +100,21 @@ sequenceDiagram
 }
 ```
 ---
-`ready`
+### `ready`
 ```json
 {
   "type": "ready"
 }
 ```
 ---
-`start`
+### `start`
 ```json
 {
   "type": "start",
 }
 ```
 ---
-`update`
+### `update`
 ```json
 {
   "type": "update",
@@ -156,7 +157,7 @@ sequenceDiagram
 }
 ```
 ---
-`request`
+### `request`
 ```json
 {
   "type": "request",
@@ -169,7 +170,7 @@ sequenceDiagram
 }
 ```
 ---
-`command`
+### `command`
 ```json
 {
   "type": "command",
