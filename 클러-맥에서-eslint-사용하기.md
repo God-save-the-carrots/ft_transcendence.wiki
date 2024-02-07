@@ -41,7 +41,7 @@ npx eslint "**/*.js" --fix
 ```
 
 # Side things
-1. eslint에서 제외하고 싶은 파일 추가
+1. eslint에서 제외하고 싶은 파일 추가 (.eslintrc.* 안에)
 ```json
 // 여기에 이름 추가
 "ignorePatterns": ["frontend/src/three.js", "backend", "frontend/src/threejs/", "frontend/src/game/"],
