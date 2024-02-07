@@ -23,8 +23,10 @@ npm install eslint-plugin-prettier eslint-config-prettier --save-dev
 4. package 초기 설정
 ```bash
 npm init
+
+# 뭐라고 계속 나올텐데 수정할 거 없고 그냥 엔터 치기
 ```
-`node_modules` 폴더가 생성됨
+- `node_modules` 폴더가 생성됨
 
 5. eslint 초기 설정 (`.eslintrc.*` 파일이 존재한다면 생략)
 ```bash
