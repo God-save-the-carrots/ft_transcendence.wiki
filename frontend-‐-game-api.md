@@ -61,7 +61,8 @@ end_game
 }
 
 end_game_confirm
----JSONC
+---
+```JSONC
 {
   "type": "info",
   "cause": "end_game_confirm"
