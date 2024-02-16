@@ -67,4 +67,4 @@ end_game_confirm
   "type": "info",
   "cause": "end_game_confirm"
 }
-``````
+```
