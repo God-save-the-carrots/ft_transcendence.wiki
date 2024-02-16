@@ -60,7 +60,8 @@ end_game
   "cause": "end_game"
 }
 
-// end_game_confirm
+end_game_confirm
+---JSONC
 {
   "type": "info",
   "cause": "end_game_confirm"
